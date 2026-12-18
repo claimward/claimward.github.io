@@ -65,7 +65,7 @@
   <section class="how">
     <div class="wrap">
       <h2>Install on macOS</h2>
-      <p>Download the graphical installer attached to v0.13.1, <a href="{{ .Site.Params.macosInstallerURL }}">Claimward-Installer.dmg</a>. It places Claimward.app and installs the privileged helper after you approve it as an administrator.</p>
+      <p>Download the graphical installer attached to v0.13.3, <a href="{{ .Site.Params.macosInstallerURL }}">Claimward-Installer.dmg</a>. Since v0.13.2, CI builds it and verifies its build stamp before attaching it. It places Claimward.app and installs the privileged helper after you approve it as an administrator.</p>
       <p>The DMG is not signed or notarized (internal use), so nothing authenticates the download except you: before opening it, run <code>shasum -a 256 ~/Downloads/Claimward-Installer.dmg</code> and compare the result with the SHA-256 shown for the file on the release page. Only if it matches, allow the first launch in System Settings, Privacy &amp; Security, Open Anyway. The steps, the uninstall and the details are in the <a href="{{ .Site.Params.macosDocsURL }}">macOS app documentation</a>.</p>
     </div>
   </section>
