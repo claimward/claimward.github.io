@@ -15,7 +15,7 @@ disableKinds = ["taxonomy", "term"]
   # deep link has to name the version.
   getStartedURL = "https://claimward.github.io/docs/latest/getting-started/"
   githubURL = "https://github.com/claimward"
-  macosInstallerURL = "https://github.com/claimward/claimward-vpn-app-osx/releases/download/v0.13.1/Claimward-Installer.dmg"
+  macosInstallerURL = "https://github.com/claimward/claimward-vpn-app-osx/releases/download/v0.13.3/Claimward-Installer.dmg"
   macosDocsURL = "https://claimward.github.io/docs/latest/components/macos-app/#installer"
 
   [[params.features]]
@@ -55,7 +55,7 @@ disableKinds = ["taxonomy", "term"]
 
   [[params.components]]
     name = "claimward-vpn-app-osx"
-    body = "macOS app: native window and status item (go-widgets with the system's text fields), privileged helper (LaunchDaemon); a notification when the tunnel drops; every button has an icon and long text wraps instead of truncating; the Dock icon reopens the window, and the server window has a banner and fits its content. A graphical installer DMG is attached to v0.13.1 (unsigned, internal use)."
+    body = "macOS app: native window and status item (go-widgets with the system's text fields), privileged helper (LaunchDaemon); a notification when the tunnel drops; every button has an icon and long text wraps instead of truncating; the Dock icon reopens the window, and the server window has a banner and fits its content. A graphical installer DMG is built and attached by CI since v0.13.2 (unsigned, internal use); v0.13.3 hardens the build-time worktree cleanliness check, which now decides from file content."
     url = "https://github.com/claimward/claimward-vpn-app-osx"
 
   [[params.components]]
